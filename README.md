@@ -17,22 +17,24 @@ Windows 작업 스케줄러보다 훨씬 단순하게, **한 화면에서 표로
 
 ![GUI Apps Controller 메인 창](GuiAppsController/app_control.png)
 
-- **버전**: 1.5.1
+- **버전**: 1.6.0
 - **OS**: Windows 10/11 (x64)
-- **다운로드**: [GuiAppsController-Setup-1.5.1.exe](GuiAppsController/GuiAppsController-Setup-1.5.1.exe)
-- **소스 코드**: [github.com/cflab2017/GUI_Apps_Controler](https://github.com/cflab2017/GUI_Apps_Controler)
+- **다운로드**: [GuiAppsController-Setup-1.6.0.exe](GuiAppsController/GuiAppsController-Setup-1.6.0.exe)
 - **사용법**: [상세 가이드 보기](GuiAppsController/blog.md)
 - **인터랙티브 데모**: [브라우저에서 미리보기](https://htmlpreview.github.io/?https://github.com/cflab2017/codingnow_release/blob/main/GuiAppsController/demo.html) · [HTML 소스](GuiAppsController/demo.html)
 
-**주요 기능**
+**주요 기능 (무료)**
 - 매일 / 매주(요일 선택) / 1회 일정 — 클릭 두 번이면 등록·편집·삭제
 - "다음 실행" 시각 자동 계산 표시 — 일정이 의도대로 잡혔는지 한눈에 확인
 - **[지금 실행]** 버튼으로 일정과 무관하게 즉시 실행 (등록 직후 검증용)
 - 실행 히스토리 영구 저장 (최근 500개, 성공/실패 컬러 강조)
 - JSON 가져오기 / 내보내기 — PC 간 일정 동기화
-- **Telegram 봇** — 외부에서 `/list`·`/run`·`/screenshot`·`/lock`·`/shutdown` 등 원격 제어
 - Windows 절전/재개 이벤트 감지 — 노트북을 닫았다 열어도 일정 정상 동작
 - 다크 모드 자동 전환, 다중 선택 일괄 작업, 검색 필터
+
+**Pro 기능 (라이선스 키로 활성화)**
+- **Telegram 봇 원격 제어** — 외부에서 `/list`·`/run`·`/screenshot`·`/lock`·`/shutdown` 등으로 PC 제어
+- 하나의 인스톨러로 설치하고, 구매 시 발급받은 라이선스 키를 설정 → License 탭에 입력하면 잠금 해제됩니다.
 
 ---
 
