@@ -152,5 +152,4 @@ tags: ["StarCraft", "SC:R", "미니맵", "오버레이", "정찰", "본진방어
 ---
 
 > 📥 [Portable zip 0.5.1 받기](https://github.com/cflab2017/codingnow_release/raw/main/StarCraftMinimapRadar/StarCraftMinimapRadar-0.5.1-portable-x64.zip)
-> 📖 [전체 사용자 가이드 · 개발 노트 시리즈](index.md)
 > 💬 제작자 블로그: [coding-now.com](https://coding-now.com)
