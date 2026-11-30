@@ -41,7 +41,9 @@ Windows 작업 스케줄러보다 훨씬 단순하게, **한 화면에서 표로
 ### 2. StarCraft Minimap Radar
 
 SC:R 미니맵을 픽셀로 감시해 **적의 이동·본진 침입을 실시간으로 알려주는** 무료 오버레이.
-게임 메모리·D3D에 일절 손대지 않고 화면 픽셀만 분석하므로 EULA 위반 위험 없음.
+게임 프로세스에 접근하지 않고, 내 화면에서 지정한 미니맵 영역만 캡처해 픽셀 색을 분석합니다.
+
+> **쓰기 전에 확인해 주세요.** 이 프로그램을 써도 계정에 문제가 없다고 보장하지 않습니다. 블리자드 약관 1.C.ii 는 블리자드가 명시적으로 허가하지 않은 방법으로 다른 사람보다 유리해지는 것을 금지하고, 어기면 이용 권한을 정지하거나 취소할 수 있다고 적고 있습니다. 화면만 캡처하는 방식이 여기에 해당하는지는 확인하지 못했으니, [블리자드 최종 사용자 라이선스 계약(영문 · 2024-03-21 개정)](https://www.blizzard.com/en-us/legal/fba4d00f-c7e4-4883-b8b9-1b4500a402ea/blizzard-end-user-license-agreement)을 직접 읽고 판단해 주세요.
 
 ![StarCraft Minimap Radar](StarCraftMinimapRadar/StarCraftMinimapRadar_03.png)
 
