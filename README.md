@@ -50,7 +50,6 @@ SC:R 미니맵을 픽셀로 감시해 **적의 이동·본진 침입을 실시�
 - **버전**: 0.5.1
 - **OS**: Windows 10/11 (x64)
 - **다운로드**: [StarCraftMinimapRadar-0.5.1-portable-x64.zip](StarCraftMinimapRadar/StarCraftMinimapRadar-0.5.1-portable-x64.zip)
-- **소스 코드**: [github.com/cflab2017/StarCraftMinimapRadar](https://github.com/cflab2017/StarCraftMinimapRadar)
 - **사용법**: [상세 가이드 보기](StarCraftMinimapRadar/blog-promo.md)
 
 **주요 기능**

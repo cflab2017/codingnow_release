@@ -6,8 +6,7 @@ tags: ["StarCraft", "SC:R", "미니맵", "오버레이", "정찰", "본진방어
 ---
 
 > 제작자 **Joseph.han** · [coding-now.com](https://coding-now.com)
-> 다운로드: [최신 Release (Portable zip)](https://github.com/cflab2017/StarCraftMinimapRadar/releases) · 압축 풀고 .exe만 실행하면 끝
-> 깃허브: [cflab2017/StarCraftMinimapRadar](https://github.com/cflab2017/StarCraftMinimapRadar)
+> 다운로드: [Portable zip 0.5.1](https://github.com/cflab2017/codingnow_release/raw/main/StarCraftMinimapRadar/StarCraftMinimapRadar-0.5.1-portable-x64.zip) · 압축 풀고 .exe만 실행하면 끝
 
 ## 미니맵, 매번 놓치셨죠?
 
@@ -34,7 +33,7 @@ tags: ["StarCraft", "SC:R", "미니맵", "오버레이", "정찰", "본진방어
 
 ## 2단계 — 앱 받아서 실행
 
-[Releases 페이지](https://github.com/cflab2017/StarCraftMinimapRadar/releases)에서 `StarCraftMinimapRadar-x.y.z-portable-x64.zip` 받고 **압축만 풀면** 됩니다. 설치 과정 없고, .NET 런타임도 exe 안에 포함되어 있어 의존성도 없습니다.
+[배포 폴더](https://github.com/cflab2017/codingnow_release/tree/main/StarCraftMinimapRadar)에서 `StarCraftMinimapRadar-0.5.1-portable-x64.zip` 받고 **압축만 풀면** 됩니다. 설치 과정 없고, .NET 런타임도 exe 안에 포함되어 있어 의존성도 없습니다.
 
 > Windows SmartScreen이 처음 한 번 경고를 띄울 수 있습니다. (자체 서명한 무료 도구라 그렇습니다.) **추가 정보 → 실행**으로 넘어가시면 됩니다.
 
@@ -140,19 +139,18 @@ tags: ["StarCraft", "SC:R", "미니맵", "오버레이", "정찰", "본진방어
 
 ---
 
-## ❤️ 무료 + 오픈소스 + 게임에 손대지 않음
+## ❤️ 무료 + 화면 캡처 방식 + 설치 없음
 
 - **무료** — Portable zip 받아서 실행하면 끝. 광고도 결제도 없습니다.
 - **화면 캡처 방식** — 게임 프로세스에 접근하지 않습니다. 내 화면에서 지정한 미니맵 영역의 픽셀만 봅니다.
-- **오픈소스 (MIT)** — [깃허브](https://github.com/cflab2017/StarCraftMinimapRadar)에서 전체 코드 확인 가능
 - **한국어 / English 두 언어 지원** — 컨트롤 패널 우상단에서 즉시 전환
 
-만들면서 즐거웠고, 사용자분께서도 한 판이라도 더 편하게 즐기시면 좋겠습니다. 버그나 제안은 [GitHub Issues](https://github.com/cflab2017/StarCraftMinimapRadar/issues)로 알려주시면 빠르게 반영하겠습니다.
+만들면서 즐거웠고, 사용자분께서도 한 판이라도 더 편하게 즐기시면 좋겠습니다. 버그나 제안은 [사이트 연락처](https://www.coding-now.com/contact)로 알려주시면 빠르게 반영하겠습니다.
 
 좋은 경기 되세요. 🛡️
 
 ---
 
-> 📥 [최신 Portable zip 받기](https://github.com/cflab2017/StarCraftMinimapRadar/releases)
+> 📥 [Portable zip 0.5.1 받기](https://github.com/cflab2017/codingnow_release/raw/main/StarCraftMinimapRadar/StarCraftMinimapRadar-0.5.1-portable-x64.zip)
 > 📖 [전체 사용자 가이드 · 개발 노트 시리즈](index.md)
 > 💬 제작자 블로그: [coding-now.com](https://coding-now.com)
